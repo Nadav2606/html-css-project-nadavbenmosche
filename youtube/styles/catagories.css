@@ -1,0 +1,36 @@
+.catagories-bar {
+  position: fixed;
+  display: flex;
+  /* z-index: 1; */
+  top: 54px;
+  left: 114px;
+  background-color: white;
+  height: 61px;
+  align-items: center;
+  gap: 10px;
+  padding: 0 20px;
+  border-bottom: 1px solid rgb(130, 116, 116);
+  width: 100%;
+}
+
+.catagories-bar div {
+  background-color: #756a6a42;
+  padding: 6px 16px;
+  border-radius: 8px;
+  white-space: nowrap;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.catagories-bar div:hover {
+  background-color: white;
+}
+
+.catagories-bar .all {
+  background-color: black;
+  color: white;
+}
+
+.catagories-bar .all:hover {
+  background-color: gray;
+}

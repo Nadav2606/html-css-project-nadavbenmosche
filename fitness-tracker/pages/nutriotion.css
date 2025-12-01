@@ -1,0 +1,40 @@
+.meals-grid {
+  background: var(--bg-light);
+  border-radius: 12px;
+  box-shadow: 12px 17px 20px var(--bg-dark);
+  padding: 20px;
+}
+
+.meal-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+.timeline {
+  width: 40px;
+  margin-top: 200px;
+  height: 40px;
+  position: relative;
+  padding: 40px;
+}
+
+.time::before {
+  content: "";
+  position: absolute;
+  background: var(--bg-dark);
+  width: 2px;
+  top: 0;
+  bottom: 0;
+  border-radius: 10px;
+  transform: translateX(-50px);
+  left: 20%;
+}
+
+.time {
+  width: 16px;
+  position: relative;
+  height: 16px;
+  border: 3px solid black;
+  z-index: 3;
+  border-radius: 50%;
+}

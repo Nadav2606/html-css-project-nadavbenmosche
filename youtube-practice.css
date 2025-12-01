@@ -1,0 +1,56 @@
+.maindiv {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 20px;
+}
+.thumbnail-1 {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.channel-1 {
+  width: 40px;
+  border-radius: 25px;
+}
+p {
+  margin: 0;
+}
+
+.video-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.video-author,
+.video-info {
+  font-size: 14px;
+  color: gray;
+}
+
+.thumbanil-row {
+  margin-bottom: 12px;
+}
+
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+.search-bar {
+  display: block;
+}
+
+@media (max-width: 748) {
+  .maindiv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500) {
+  .maindiv {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}

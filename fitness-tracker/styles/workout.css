@@ -1,0 +1,47 @@
+.workout-list {
+  background-color: var(--bg-white);
+  border-radius: 12px;
+  box-shadow: rgba(0, 0, 0, 0, 0.35) 0px 5px 15px;
+  border: 1px solid var(--border);
+}
+
+.workout-items {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.workout-items:last-child {
+  border-bottom: none;
+}
+
+.workout-icon {
+  font-size: 40px;
+  background-color: var(--bg-light);
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.workout-info {
+  flex: 1;
+}
+
+.workout-info h4 {
+  font-size: 18px;
+  color: var(--text-dark);
+  margin-bottom: 5px;
+}
+
+.workout-info p {
+  font-size: 14px;
+  color: var(--text-gray);
+}
+
+.workout-finish {
+  font-size: 14px;
+  color: var(--text-gray);
+}

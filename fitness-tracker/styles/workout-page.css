@@ -1,0 +1,74 @@
+.workout-videos {
+  margin-right: 10px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+.thumbanil2 {
+  width: 400px;
+  display: block;
+}
+
+.thumbanil-row {
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.video-time {
+  position: absolute;
+  bottom: 8px;
+  left: 5px;
+  padding: 1px 4px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  border-radius: 5px;
+  font-weight: lighter;
+}
+
+.channel-pictures {
+  width: 40px;
+  border-radius: 30px;
+}
+
+.thumbanil2 {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+.video-title {
+  color: black;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.video-author {
+  font-size: 14px;
+  color: black;
+}
+.maindiv {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 20px;
+}
+
+@media (max-width: 748px) {
+  .maindiv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 550px) {
+  .maindiv {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}

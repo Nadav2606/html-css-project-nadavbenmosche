@@ -1,0 +1,20 @@
+.side-bar {
+  background: var(--bg-white);
+  border-left: 1px solid var(--border);
+  padding: 30px 0;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 25px;
+  color: var(--text-gray);
+  border-right: 3px solid transparent;
+}

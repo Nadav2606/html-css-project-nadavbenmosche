@@ -1,0 +1,56 @@
+.about {
+  background-image: url(/Project/images-project/about.png);
+  padding: 100px 20px;
+}
+
+.about-continer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about-text {
+  max-width: 400px;
+  color: black;
+  font-size: larger;
+}
+
+.about-text h2 {
+  font-size: 50x;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.about-text p {
+  margin-bottom: 20px;
+  color: snow;
+}
+
+.about-img img {
+  width: 500px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10p black;
+}
+
+@media (max-width: 748px) {
+  .about {
+    padding: 20px 30px;
+  }
+  .about-continer {
+    flex-direction: column;
+  }
+
+  .about-img img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .about-text h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+}

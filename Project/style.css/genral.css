@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --animation-speed-slows: 45s;
+  --animation-speed-fast: 12s;
+  --heli-size: 200px;
+  --jet-size: 250px;
+  --dd-size: 50px;
+  --hfz-size: 200px;
+  --hf-size: 240px;
+  --cs-size: 200px;
+
+  /* צבעים */
+  --primary: #825ac2;
+  --primary-dark: #005ac1;
+  --success: #8dff5f;
+  --danger: #d92b3a;
+  /* טקסט */
+  --text-dark: #22283a;
+  --text-gray: #8c8c8c;
+  --text-light: #b5a9a9;
+
+  /* רקעים */
+  --bg-white: #ffffff;
+  --bg-light: #ebeef2;
+  --bg-dark: #22283a;
+  /* גבולות */
+  --border: #ebe7e7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+
+  opacity: 0;
+  animation: fadeIn 1.5s ease-in forwards;
+}
+
+section {
+  padding: 80px 0;
+  opacity: 0;
+  animation: sectionfade 1.5s ease-out forwards;
+}
+
+.container {
+  width: 100%;
+  padding: 0 20px;
+  max-width: 1400px;
+  /* margin: 0 auto; */
+}
+
+section:nth-of-type(1) {
+  animation-delay: 0.5s;
+}
+section:nth-of-type(2) {
+  animation-delay: 0.4s;
+}
+section:nth-of-type(3) {
+  animation-delay: 0.3s;
+}
+section:nth-of-type(4) {
+  animation-delay: 0.2s;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* keyframes animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sectionfade {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

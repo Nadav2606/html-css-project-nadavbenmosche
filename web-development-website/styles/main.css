@@ -1,0 +1,103 @@
+main {
+  margin-top: 100px;
+}
+
+.intro {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro-content {
+  max-width: 700px;
+  background-color: orange;
+  padding: 40px;
+  color: white;
+}
+
+.intro-content h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.intro-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  background-color: chartreuse;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  background-color: aquamarine;
+}
+
+.services {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.service-card {
+  background-color: darkcyan;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px;
+  transition: transform 0.4s;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card h3 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+.service-card img {
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+@media (max-width: 748px) {
+  main {
+    margin-top: 150px;
+  }
+
+  .intro-content h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+
+  .intro {
+    padding: 20px 30px;
+  }
+
+  .intro-content p {
+    font-size: 15px;
+  }
+}

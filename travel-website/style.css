@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Momo Trust Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgba(0, 0, 0, 0.845);
+  color: snow;
+}
+
+header {
+  background-image: url(./travel-pic.webp);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.054);
+  padding: 50px;
+  border-radius: 10px;
+}
+
+header h1 {
+  font-size: 45px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 25px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: rgb(71, 255, 175);
+  padding: 16px 30px;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.section .content {
+  background-color: rgba(0, 0, 0, 0.457);
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.section::before {
+  content: "";
+  background-color: rgba(0, 0, 0, 0.37);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.mountains {
+  background-image: url(./tiwan.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.city {
+  background-image: url(/travel-website/city\ nyc.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+}

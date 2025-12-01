@@ -1,0 +1,18 @@
+:root {
+  /* צבעים */
+  --primary: #825ac2;
+  --primary-dark: #005ac1;
+  --success: #8dff5f;
+  --danger: #d92b3a;
+  /* טקסט */
+  --text-dark: #22283a;
+  --text-gray: #8c8c8c;
+  --text-light: #b5a9a9;
+
+  /* רקעים */
+  --bg-white: #ffffff;
+  --bg-light: #ebeef2;
+  --bg-dark: #22283a;
+  /* גבולות */
+  --border: #ebe7e7;
+}

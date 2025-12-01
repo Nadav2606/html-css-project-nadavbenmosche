@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  text-align: center;
+  background-color: aqua;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.box {
+  background-color: beige;
+  width: 200px;
+  padding: 20px;
+  border: 5px solid black;
+  font-size: 20px;
+}
+
+.content-box {
+  box-sizing: content-box;
+  background-color: chartreuse;
+}
+
+.border-box {
+  box-sizing: border-box;
+  background-color: violet;
+}

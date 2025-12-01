@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitness-Tracker - Dashbord</title>
+    <link rel="stylesheet" href="/fitness-tracker/styles/header.css" />
+    <link rel="stylesheet" href="styles/colors.css" />
+    <link rel="stylesheet" href="/fitness-tracker/styles/rest.css" />
+    <link rel="stylesheet" href="./styles/sidebar.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/workout.css">
+    <link rel="stylesheet" href="./styles/workout-page.css">
+  </head>
+  <body>
+    <!-- header -->
+    <header class="main-header">
+      <div class="header-left">
+        <a href="main.html">
+          <h1>Fitness-Tracker💪</h1>
+        </a>
+      </div>
+
+      <div class="header-right">
+        <div style="position: relative;">
+          <button class="icon-btn">🔔</button>
+          <span style="position: absolute;
+          background-color: red;
+          padding: 5px;
+          height: 25px;
+          width: 25px;
+          border-radius: 50px;
+          color: white;
+          top: -10px;
+          right: -1px;
+          text-align: center;">2</span>
+        </div>
+        <button class="icon-btn">⚙️</button>
+        <div class="profile-pic">👤</div>
+      </div>
+    </header>
+    <!-- Dashbord continer -->
+    <div class="dashbord-container">
+      <aside class="side-bar">
+        <nav class="sidebar-nav">
+          <a href="./pages/workouts.html" class="nav-item">
+            <span>💪</span>
+            <span>Work-out</span>
+          </a>
+          <a href="/fitness-tracker/pages/nutrition.html" class="nav-item">
+            <span>😋</span>
+            <span>Nutrition</span>
+          </a>
+          <a href="/fitness-tracker/pages/profile.html" class="nav-item">
+            <span>😁</span>
+            <span>Profile</span>
+          </a>
+        </nav>
+      </aside>
+
+          <!-- Main-Contant -->
+    <main class="main-contant">
+      <section class="stats">
+        <h2 class="section-title">Todays-Stats</h2>
+           <!-- card 1 -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="card-icon">🏃</div>
+          <div>
+            <h3>Steps</h3>
+            <p class="stat-number">8,576</p>
+            <p class="stat-goal">goal: 10,000</p>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+              <!-- card 2 -->
+        <div class="stat-card">
+          <div class="card-icon">🔥</div>
+          <div class="card-contant">
+            <h3>Calories</h3>
+            <p class="stat-number">1,845</p>
+            <p class="stat-goal">goal: 10,000</p>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+
+                <!-- card 3 -->
+        <div class="stat-card">
+          <div class="card-icon">💧</div>
+          <div class="card-contant">
+            <h3>Water</h3>
+            <p class="stat-number">5 cups</p>
+            <p class="stat-goal">goal: 8 cups</p>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div> 
+
+               <!-- card 4 -->
+        <div class="stat-card">
+          <div class="card-icon">😴</div>
+          <div class="card-contant">
+            <h3>Sleep</h3>
+            <p class="stat-number">6h</p>
+            <p class="stat-goal">goal: 7h</p>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+
+      </div>
+      </section>
+
+      <section class="weekly-progress">
+      <h2 class="section-title">Weekly-Progress</h2>
+
+      <div class="chart-card">
+        <div class="bar-chart">
+          <div class="bar" style="height:50%">
+            <div class="label">Sunday</div>
+          </div>
+          <div class="bar" style="height:58%">
+            <div class="label">Munday</div>
+          </div>
+          <div class="bar" style="height: 70%">
+            <div class="label">Tusday</div>
+          </div>
+          <div class="bar" style="height: 65%">
+            <div class="label">Wednesday</div>
+          </div>
+          <div class="bar" style="height: 80%">
+            <div class="label">Thursday</div>
+          </div>
+          <div class="bar" style="height: 90%">
+            <div class="label">Friday</div>
+          </div>
+          <div class="bar" style="height:100%">
+            <div class="label">Saturday</div>
+          </div>
+        </div>
+      </div>
+     
+            
+
+
+
+     </section>
+
+      <!-- workouts -->
+     <!-- workout1 -->
+     <section class="Work-out">
+      <h2 class="section-title">Recent-workout</h2>
+
+      <div class="workout-list">
+        <div class="workout-items">
+          <div class="workout-icon">🏃</div>
+          <div class="workout-info">
+            <h4>Morning Run</h4>
+            <p>5.2 Km &#183; 30 min</p>
+          </div>
+          <span class="workout-finish">2 hours ago</span>
+        </div>
+                   <!-- workout2 -->
+        <div class="workout-items">
+          <div class="workout-icon">🚴‍♀️</div>
+          <div class="workout-info">
+            <h4>Spining</h4>
+            <p>20 Km &#183; 1h </p>
+          </div>
+          <span class="workout-finish">Yesterday</span>
+        </div>
+                 <!-- workout3 -->
+        <div class="workout-items">
+          <div class="workout-icon">🤸</div>
+          <div class="workout-info">
+            <h4>Exrecises</h4>
+            <p>Flexibility &#183; 30 min</p>
+          </div>
+          <span class="workout-finish">2 days ago</span>
+        </div>
+
+
+        
+
+      </div>
+     </section>
+
+
+    </main>
+  </body>
+</html>

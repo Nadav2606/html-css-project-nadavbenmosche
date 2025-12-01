@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Development Website</title>
+    <link rel="stylesheet" href="styles/genral.css" />
+    <link rel="stylesheet" href="./styles/header.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/about.css" />
+    <link rel="stylesheet" href="./styles/contect.css" />
+    <link rel="stylesheet" href="./styles/footer.css" />
+  </head>
+  <body>
+    <!-- כותרת ראש -->
+    <header>
+      <div class="container">
+        <div class="logo">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnIlZ7p0f-Lx39ea6xZPImB1gznz0MV6suZg&s"
+          />
+          <h1>FullStack</h1>
+        </div>
+
+        <nav>
+          <ul>
+            <li><a href="#intro">HOME</a></li>
+            <li><a href="#services"> SERVICES</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </nav>
+
+        <!-- <a href="" class="cta-btn">get started</a> -->
+      </div>
+    </header>
+
+    <!-- אמצע דף -->
+    <!-- child1 -->
+    <main>
+      <section id="intro" class="intro">
+        <div class="intro-content">
+          <h2>Grow Your Business With Confidence</h2>
+          <p>We provied solution to help your business reach its potinal.</p>
+
+          <a href="" class="cta-btn">Learn More</a>
+        </div>
+      </section>
+
+      <!-- אמצע דף - שירותים -->
+      <!-- child2 -->
+      <section id="services" class="services">
+        <h2>Our Services</h2>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLkNu6MhNMOu02871w6Xp2Lf2A9NiDtDyseA&s"
+            />
+            <h3>Web Development</h3>
+            <p>Mordern, responsive website that engage your audiance</p>
+          </div>
+          <div class="service-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5OiVSKW1eOovnh0MqgYY4Co2lBZHZxL4TFg&s"
+            />
+            <h3>Markting</h3>
+            <p>Smart strategies that helps your brand stand out online</p>
+          </div>
+
+          <div class="service-card">
+            <img src="https://i.ytimg.com/vi/GQS7wPujL2k/maxresdefault.jpg" />
+            <h3>Design</h3>
+            <p>beautiful visual design that make people to buy from you</p>
+          </div>
+        </div>
+      </section>
+      <!-- about -->
+      <!-- child3 -->
+      <section id="about" class="about">
+        <div class="about-continer">
+          <div class="about-img">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPV0S6QPMqXN7rCVsTPsQzKSWcb2mpBU6Z4Q&s"
+            />
+          </div>
+          <div class="about-text">
+            <h2>about us</h2>
+            <p>
+              We are a creative digital agency helping small and medium-sizes
+              business to grow online. our mission is ti deliver modern and
+              effective digital solution
+            </p>
+            <p>
+              From web design to markting, we bring your business to life
+              through coding and Tech!
+            </p>
+            <a class="cta-btn" href="">Contact us</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- contact-צור קשר -->
+      <!-- child4 -->
+      <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <p>
+          We will love to hear from you!😁 Fill out the form below and we we'll
+          respond quickly
+        </p>
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Your-Name:</label>
+            <input
+              id="name"
+              type="text"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your-Email:</label>
+            <input
+              id="name"
+              type="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Your-Phone:</label>
+            <input
+              id="name"
+              type="number"
+              placeholder=" Enter Phone-Number"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your-Message:</label>
+            <textarea
+              name=""
+              id="Message"
+              placeholder="Enter Your Message"
+              required
+            ></textarea>
+          </div>
+
+          <button class="cta-btn">Send Message</button>
+        </form>
+      </section>
+
+      <!-- footer -->
+      <footer class="main-footer">
+        <div class="footer-continer">
+          <div class="footer-logo">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/16990/16990193.png"
+            />
+
+            <h3>MyBusiness &#169; 2025</h3>
+          </div>
+          <div class="footer-links">
+            <a href="#intro">home</a>
+            <a href="#services">Service</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <p>buid with ❤️ by our community</p>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

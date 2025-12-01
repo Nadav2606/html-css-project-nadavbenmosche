@@ -1,0 +1,50 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.middle {
+  display: flex;
+  align-items: center;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+}
+
+/* style icons */
+
+.channel-pictures {
+  width: 32px;
+  border-radius: 50px;
+}
+
+.icons {
+  width: 40px;
+}
+
+.upload {
+  width: 60px;
+}
+
+.voice-search {
+  width: 35px;
+}
+
+.search {
+  width: 40px;
+}
+
+.logo {
+  width: 100px;
+}
+
+.hamburger {
+  width: 50px;
+}

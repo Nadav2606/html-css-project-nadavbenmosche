@@ -1,0 +1,136 @@
+.dashbord-container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  height: 100vh;
+  background-color: var(--bg-light);
+  height: 120vh;
+  width: 100%;
+}
+
+.main-contant {
+  padding: 30px;
+  background-image: url(/Project/images-project/game-background-stats.jpg);
+  height: 135vh;
+  opacity: 0.8;
+  background-repeat: no-repeat;
+  width: 97%;
+  background-size: cover;
+}
+
+.section-title {
+  font-size: 35px;
+  color: snow;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+section p {
+  color: #fff736;
+  padding-bottom: 10px;
+  font-size: 20px;
+}
+/* grid */
+.votes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+  cursor: pointer;
+}
+
+.stat-card {
+  background: transparent;
+  padding: 25px;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+  border: 2px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: all 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card-icon {
+  font-size: 40px;
+}
+
+.card-contant h3 {
+  font-size: 20px;
+  color: chartreuse;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: snow;
+  margin-bottom: 7px;
+}
+
+.stat-goal {
+  font-size: 17px;
+  color: var();
+}
+/* progress bar */
+.progress-bar {
+  width: 100%;
+  height: 15px;
+  background: var(--bg-light);
+  border-radius: 30px;
+}
+
+.progress-fill {
+  background: linear-gradient(var(--success), var(--danger));
+  height: 10px;
+  border-radius: 30px;
+  width: 80%;
+}
+/* Ganres survay */
+.genres-survay {
+  margin-bottom: 30px;
+}
+
+.chart-card {
+  background: transparent;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: rgba(0, 0, 0, 0.35) 1px 3px 20px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 300px;
+  gap: 10px;
+  padding: 20px 0;
+}
+
+.bar {
+  background: linear-gradient(var(--primary), var(--primary-dark));
+  border-radius: 8px 8px;
+  width: 50%;
+  min-height: 40px;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.bar:hover {
+  opacity: 0.8;
+  transform: scale(1.03);
+}
+
+.label {
+  position: absolute;
+  bottom: -25px;
+  left: 5px;
+  font-size: 15px;
+  color: rgb(203 196 255);
+}

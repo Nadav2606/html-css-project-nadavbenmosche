@@ -1,0 +1,167 @@
+:root {
+  --sky-gradient: linear-gradient(
+    #000000 0%,
+    #3e0666 10%,
+    #78b2d7 30%,
+    #d7d7bc 50%,
+    #eda622 70%,
+    #e0553d 85%,
+    rgb(231, 90, 65) 90%,
+    black 100%
+  );
+
+  --animation-speed-slows: 45s;
+  --animation-speed-fast: 6s;
+  --ground-color: #b47e7e;
+  --sun-size: 200px;
+  --cloud-size: 250px;
+  --birds-size: 150px;
+  --dog-size: 200px;
+  --family-size: 400px;
+  --spong-size: 200px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.sun {
+  width: var(--sun-size);
+  position: absolute;
+  top: 35px;
+  right: 10%;
+  animation: sunMove 10s ease-in-out infinite alternate;
+}
+
+.cloud {
+  width: var(--cloud-size);
+  animation: cloudMove var(--animation-speed-fast) linear infinite;
+  opacity: 0.3;
+  position: absolute;
+  top: 80px;
+}
+
+.slow {
+  width: var(--cloud-size);
+  animation: cloudMove var(--animation-speed-slows) linear infinite;
+  top: 130px;
+}
+
+.sky {
+  background: var(--sky-gradient);
+  width: 100%;
+  height: 50vh;
+  position: relative;
+}
+
+.birds {
+  width: var(--birds-size);
+  position: absolute;
+  top: 40%;
+  right: 0;
+  animation: birdsMove 20s linear infinite;
+}
+
+.ground {
+  background-color: var(--ground-color);
+  height: 55vh;
+  border-top: 8px groove blue;
+  position: relative;
+}
+
+.dog {
+  width: var(--dog-size);
+  position: absolute;
+  bottom: 50px;
+  animation: dogMove var(--animation-speed-fast) linear infinite;
+}
+
+.family {
+  width: var(--family-size);
+  position: absolute;
+  right: 5%;
+  animation: familyMove var(--animation-speed-slows) linear infinite;
+}
+
+.spong {
+  width: var(--spong-size);
+  position: absolute;
+  bottom: 100px;
+  animation: spong 1.5s infinite;
+}
+
+/* Key-Frames */
+
+@keyframes sunMove {
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(90px);
+  }
+}
+
+@keyframes cloudMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+@keyframes birdsMove {
+  from {
+    transform: translateX(0) translateY(30px);
+  }
+
+  to {
+    transform: translateX(-100vw) translateY(-200px);
+  }
+}
+
+@keyframes dogMove {
+  from {
+    left: -250px;
+  }
+
+  to {
+    left: 100vw;
+  }
+}
+
+@keyframes familyMove {
+  from {
+    right: -250px;
+  }
+
+  to {
+    right: 100vw;
+  }
+}
+
+@keyframes spong {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  20% {
+    transform: translateX(20vw) translateY(-100px);
+  }
+  40% {
+    transform: translateX(40vw) translateY(0);
+  }
+  60% {
+    transform: translateX(60vw) translateY(-100px);
+  }
+  80% {
+    transform: translateX(80vw) translateY(0);
+  }
+  100% {
+    transform: translateX(100vw) translateY(0);
+  }
+}

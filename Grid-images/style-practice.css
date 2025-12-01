@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: content-box;
+}
+
+header {
+  text-align: center;
+}
+
+header h1 {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+header p {
+  color: darkblue;
+  font-size: 25px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-auto-rows: 250px;
+  grid-auto-flow: dense;
+  gap: 15px;
+}
+
+.item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.item:hover img {
+  filter: brightness(85%);
+  transform: scale(1.1);
+}
+
+.item.doom {
+  grid-column: span 2;
+}
+
+.item.wolf {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+.item.quake {
+  grid-row: span 2;
+}
